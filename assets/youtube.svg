@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="119" height="34" viewBox="0 0 119 34">
+  <rect x=".5" y=".5" width="118" height="33" rx="17" fill="#100c1b" stroke="#aa603d"/>
+  <rect x="13" y="10" width="20" height="14" rx="4.5" fill="#ff8a35"/>
+  <path d="M21 13.5v7l6-3.5z" fill="#100c1b"/>
+  <text x="41" y="22" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#ede9fe">YouTube</text>
+</svg>
