@@ -2,10 +2,10 @@
 <title>Public repositories · Weekly commit activity · Excludes bots and duplicate commits</title>
 <rect width="900" height="260" rx="14" fill="#0d0b1a"/>
 <g font-family="Arial,Helvetica,sans-serif" fill="#ede9fe">
-<text x="33" y="43" font-weight="bold" font-size="28">6</text><text x="33" y="67" fill="#c5b7e4" font-size="17">Public repos</text>
-<text x="242" y="43" font-weight="bold" font-size="28">10</text><text x="242" y="67" fill="#c5b7e4" font-size="17">Commits</text>
-<text x="451" y="43" font-weight="bold" font-size="28">4</text><text x="451" y="67" fill="#c5b7e4" font-size="17">Active days</text>
-<text x="660" y="43" font-weight="bold" font-size="28">2</text><text x="660" y="67" fill="#c5b7e4" font-size="17">Best streak</text>
+<text x="33" y="43" font-weight="bold" font-size="28">7</text><text x="33" y="67" fill="#c5b7e4" font-size="17">Public repos</text>
+<text x="242" y="43" font-weight="bold" font-size="28">43</text><text x="242" y="67" fill="#c5b7e4" font-size="17">Commits</text>
+<text x="451" y="43" font-weight="bold" font-size="28">6</text><text x="451" y="67" fill="#c5b7e4" font-size="17">Active days</text>
+<text x="660" y="43" font-weight="bold" font-size="28">3</text><text x="660" y="67" fill="#c5b7e4" font-size="17">Best streak</text>
 <rect x="34" y="89" width="13" height="13" rx="3" fill="#28213f"/>
 <rect x="34" y="105" width="13" height="13" rx="3" fill="#28213f"/>
 <rect x="34" y="121" width="13" height="13" rx="3" fill="#28213f"/>
@@ -366,17 +366,18 @@
 <rect x="850" y="89" width="13" height="13" rx="3" fill="#28213f"/>
 <rect x="850" y="105" width="13" height="13" rx="3" fill="#28213f"/>
 <rect x="850" y="121" width="13" height="13" rx="3" fill="#ffd4ac"/>
-<rect x="850" y="137" width="13" height="13" rx="3" fill="#28213f"/>
+<rect x="850" y="137" width="13" height="13" rx="3" fill="#ffd4ac"/>
+<rect x="850" y="153" width="13" height="13" rx="3" fill="#ffd4ac"/>
 <text x="34" y="235" font-size="16" fill="#c5b7e4">52 weeks · Dec 2025 – Dec 2026</text>
 <text x="865" y="235" text-anchor="end" font-size="16" fill="#c5b7e4">Public commits across repositories</text></g>
 <style>.snake{display:none}@media (prefers-reduced-motion:no-preference){.snake{display:inline}}</style><g class="snake">
-<circle r="3.3900000000000006" opacity="0.23" fill="#ff8a35"><animateMotion dur="28s" begin="-0.02s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
-<circle r="3.8200000000000003" opacity="0.34" fill="#ff8a35"><animateMotion dur="28s" begin="-0.16s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
-<circle r="4.25" opacity="0.45" fill="#ff8a35"><animateMotion dur="28s" begin="-0.30s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
-<circle r="4.680000000000001" opacity="0.56" fill="#ff8a35"><animateMotion dur="28s" begin="-0.44s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
-<circle r="5.11" opacity="0.67" fill="#ff8a35"><animateMotion dur="28s" begin="-0.58s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
-<circle r="5.54" opacity="0.78" fill="#ff8a35"><animateMotion dur="28s" begin="-0.72s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
-<circle r="5.970000000000001" opacity="0.89" fill="#ff8a35"><animateMotion dur="28s" begin="-0.86s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
-<circle r="6.4" opacity="1.00" fill="#fff2d3"><animateMotion dur="28s" begin="-1.00s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
+<circle r="3.3900000000000006" opacity="0.23" fill="#ff8a35"><animateMotion dur="28s" begin="-0.02s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L856.5 143.5 L856.5 159.5 L856.5 143.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
+<circle r="3.8200000000000003" opacity="0.34" fill="#ff8a35"><animateMotion dur="28s" begin="-0.16s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L856.5 143.5 L856.5 159.5 L856.5 143.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
+<circle r="4.25" opacity="0.45" fill="#ff8a35"><animateMotion dur="28s" begin="-0.30s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L856.5 143.5 L856.5 159.5 L856.5 143.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
+<circle r="4.680000000000001" opacity="0.56" fill="#ff8a35"><animateMotion dur="28s" begin="-0.44s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L856.5 143.5 L856.5 159.5 L856.5 143.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
+<circle r="5.11" opacity="0.67" fill="#ff8a35"><animateMotion dur="28s" begin="-0.58s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L856.5 143.5 L856.5 159.5 L856.5 143.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
+<circle r="5.54" opacity="0.78" fill="#ff8a35"><animateMotion dur="28s" begin="-0.72s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L856.5 143.5 L856.5 159.5 L856.5 143.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
+<circle r="5.970000000000001" opacity="0.89" fill="#ff8a35"><animateMotion dur="28s" begin="-0.86s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L856.5 143.5 L856.5 159.5 L856.5 143.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
+<circle r="6.4" opacity="1.00" fill="#fff2d3"><animateMotion dur="28s" begin="-1.00s" repeatCount="indefinite" path="M536.5 143.5 L536.5 159.5 L568.5 95.5 L856.5 127.5 L856.5 143.5 L856.5 159.5 L856.5 143.5 L856.5 127.5 L568.5 95.5 L536.5 159.5 L536.5 143.5"/></circle>
 </g>
 </svg>
