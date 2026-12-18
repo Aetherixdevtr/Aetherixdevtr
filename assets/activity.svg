@@ -3,7 +3,7 @@
 <rect width="900" height="260" rx="14" fill="#0d0b1a"/>
 <g font-family="Arial,Helvetica,sans-serif" fill="#ede9fe">
 <text x="33" y="43" font-weight="bold" font-size="28">7</text><text x="33" y="67" fill="#c5b7e4" font-size="17">Public repos</text>
-<text x="242" y="43" font-weight="bold" font-size="28">43</text><text x="242" y="67" fill="#c5b7e4" font-size="17">Commits</text>
+<text x="242" y="43" font-weight="bold" font-size="28">46</text><text x="242" y="67" fill="#c5b7e4" font-size="17">Commits</text>
 <text x="451" y="43" font-weight="bold" font-size="28">6</text><text x="451" y="67" fill="#c5b7e4" font-size="17">Active days</text>
 <text x="660" y="43" font-weight="bold" font-size="28">3</text><text x="660" y="67" fill="#c5b7e4" font-size="17">Best streak</text>
 <rect x="34" y="89" width="13" height="13" rx="3" fill="#28213f"/>
