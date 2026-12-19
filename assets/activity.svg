@@ -368,6 +368,7 @@
 <rect x="850" y="121" width="13" height="13" rx="3" fill="#ffd4ac"/>
 <rect x="850" y="137" width="13" height="13" rx="3" fill="#ffd4ac"/>
 <rect x="850" y="153" width="13" height="13" rx="3" fill="#ffd4ac"/>
+<rect x="850" y="169" width="13" height="13" rx="3" fill="#28213f"/>
 <text x="34" y="235" font-size="16" fill="#c5b7e4">52 weeks · Dec 2025 – Dec 2026</text>
 <text x="865" y="235" text-anchor="end" font-size="16" fill="#c5b7e4">Public commits across repositories</text></g>
 <style>.snake{display:none}@media (prefers-reduced-motion:no-preference){.snake{display:inline}}</style><g class="snake">
